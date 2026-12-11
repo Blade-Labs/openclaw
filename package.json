@@ -2289,7 +2289,7 @@
     "koffi": "3.3.1",
     "kysely": "0.29.6",
     "linkedom": "0.18.13",
-    "minimatch": "10.2.6",
+    "minimatch": "11.0.10",
     "node-edge-tts": "1.2.10",
     "npm": "12.1.0",
     "openai": "7.23.0",
